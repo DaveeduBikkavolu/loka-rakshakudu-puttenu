@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +8,7 @@
     <title>లోక రక్షకుడు పుట్టెను | Telugu Christian Song</title>
 
     <meta name="description"
-          content="Listen to Loka Rakshakudu Puttenu, a Telugu Christian Christmas song celebrating Jesus Christ.">
+        content="Listen to Loka Rakshakudu Puttenu, a Telugu Christian Christmas song celebrating Jesus Christ.">
 
     <meta name="theme-color" content="#211a27">
 
@@ -34,10 +34,8 @@
             text-align: center;
             padding: 60px 20px;
             background:
-                linear-gradient(
-                    rgba(20, 13, 25, .72),
-                    rgba(20, 13, 25, .92)
-                ),
+                linear-gradient(rgba(20, 13, 25, .72),
+                    rgba(20, 13, 25, .92)),
                 url('assets/images/cover.png') center/cover no-repeat;
         }
 
@@ -173,6 +171,78 @@
                 font-size: 17px;
             }
         }
+
+
+        .lyrics-section {
+            scroll-margin-top: 25px;
+        }
+
+        .lyrics-subtitle {
+            text-align: center;
+            color: #d9b779;
+            margin-top: -12px;
+            margin-bottom: 20px;
+        }
+
+        .lyrics {
+            background: #292230;
+            padding: 30px 20px;
+            border-radius: 18px;
+            border: 1px solid #55445b;
+        }
+
+        .lyrics-part,
+        .chorus {
+            text-align: center;
+            padding: 22px 10px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #514454;
+        }
+
+        .lyrics-part:last-child {
+            border-bottom: none;
+        }
+
+        .lyrics-part h3,
+        .chorus h3 {
+            color: #e8c78e;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .lyrics-part p,
+        .chorus p {
+            color: #eee5ef;
+            font-size: 19px;
+            line-height: 2.1;
+        }
+
+        .chorus {
+            background: #352b38;
+            border: 1px solid #65516a;
+            border-radius: 12px;
+        }
+
+        .chorus p {
+            color: #f5d69e;
+            font-weight: 500;
+        }
+
+        .lyrics-part strong {
+            color: #f5d69e;
+        }
+
+        @media(max-width: 600px) {
+            .lyrics {
+                padding: 20px 12px;
+            }
+
+            .lyrics-part p,
+            .chorus p {
+                font-size: 17px;
+                line-height: 2;
+            }
+        }
     </style>
 </head>
 
@@ -208,23 +278,18 @@
             <p>లోక రక్షకుడు పుట్టెను</p>
 
             <audio controls preload="metadata">
-                <source
-                    src="assets/audio/loka-rakshakudu-puttenu.mp3"
-                    type="audio/mpeg">
+                <source src="assets/audio/loka-rakshakudu-puttenu.mp3" type="audio/mpeg">
 
                 Your browser does not support audio playback.
             </audio>
 
             <div class="buttons">
 
-                <a class="btn primary"
-                   href="assets/audio/loka-rakshakudu-puttenu.mp3"
-                   download>
+                <a class="btn primary" href="assets/audio/loka-rakshakudu-puttenu.mp3" download>
                     ↓ Download Song
                 </a>
 
-                <button class="btn secondary"
-                        onclick="shareSong()">
+                <button class="btn secondary" onclick="shareSong()">
                     ↗ Share Song
                 </button>
 
@@ -233,32 +298,128 @@
         </div>
 
         <!-- Lyrics -->
-        <section>
 
-            <h2>🎵 పాట సాహిత్యం | Song Lyrics</h2>
+        <!-- Complete Song Lyrics -->
+        <section class="lyrics-section" id="lyrics">
+
+            <h2>🎵 పాట సాహిత్యం</h2>
+            <p class="lyrics-subtitle">లోక రక్షకుడు పుట్టెను</p>
 
             <div class="lyrics">
 
-                <!-- Replace this sample with your complete lyrics -->
+                <div class="lyrics-part">
+                    <p>
+                        ఆహా... ఆహా...<br>
+                        హల్లెలూయా... హల్లెలూయా...<br>
+                        <strong>మన రక్షకుడు జన్మించెను!</strong>
+                    </p>
+                </div>
 
-                <p>
-                    లోక రక్షకుడు పుట్టెను<br>
-                    లోకమున వెలుగై వచ్చెను<br>
-                    బేత్లెహేములో జన్మించెను<br>
-                    మనకై యేసయ్య పుట్టెను
-                </p>
+                <div class="lyrics-part">
+                    <p>
+                        బెత్లెహేములో వెలసెను వెలుగు<br>
+                        లోకమంతా నింపెను వెలుగు<br>
+                        పాపుల రక్షణకై వచ్చిన దేవుడు<br>
+                        యేసయ్యే మనకు జన్మించిన రక్షకుడు!
+                    </p>
+                </div>
 
-                <br>
+                <div class="chorus">
+                    <h3>పల్లవి</h3>
+                    <p>
+                        లోక రక్షకుడు పుట్టెను<br>
+                        ప్రేమ సందేశం తెచ్చెను<br>
+                        శాంతి మార్గము చూపెను<br>
+                        మన హృదయములో నిలిచెను!
+                    </p>
+                </div>
 
-                <p>
-                    Hallelujah! Hallelujah!<br>
-                    మన రక్షకుడు పుట్టెను<br>
-                    Hallelujah! Hallelujah!<br>
-                    యేసయ్య మనకై వచ్చెను
-                </p>
+                <div class="lyrics-part">
+                    <h3>చరణం 1</h3>
+                    <p>
+                        చీకటి లోకమున వెలుగై వచ్చెను<br>
+                        దీనుల హృదయమున ఆశగా నిలిచెను<br>
+                        పరలోక మహిమను విడిచి వచ్చెను<br>
+                        పశువుల పాకలో శిశువై పుట్టెను!
+                    </p>
+                </div>
+
+                <div class="chorus">
+                    <p>
+                        హల్లెలూయా... హల్లెలూయా...<br>
+                        రాజాధిరాజు జన్మించెను!<br>
+                        హల్లెలూయా... హల్లెలూయా...<br>
+                        లోక రక్షకుడు పుట్టెను! (2)
+                    </p>
+                </div>
+
+                <div class="lyrics-part">
+                    <h3>చరణం 2</h3>
+                    <p>
+                        దూతల గానములు ఆకాశమందున<br>
+                        మార్మోగెను ఆ శుభవార్త<br>
+                        భూమిపై మనుషులకు సమాధానము<br>
+                        దేవుని ప్రేమకు ఇదే నిదర్శనము!
+                    </p>
+                </div>
+
+                <div class="chorus">
+                    <p>
+                        హల్లెలూయా... హల్లెలూయా...<br>
+                        రాజాధిరాజు జన్మించెను!<br>
+                        హల్లెలూయా... హల్లెలూయా...<br>
+                        లోక రక్షకుడు పుట్టెను! (2)
+                    </p>
+                </div>
+
+                <div class="lyrics-part">
+                    <h3>చరణం 3</h3>
+                    <p>
+                        జ్ఞానులు వచ్చిరి కానుకలతో<br>
+                        ఆరాధించిరి భక్తి భావముతో<br>
+                        బంగారు ధూపము బోళమర్పించి<br>
+                        బాల యేసును స్తుతించిరి!
+                        <br><br>
+                        మన పాపములను తొలగించుటకు<br>
+                        మన జీవితమున మార్చుటకు<br>
+                        ప్రేమతో భువికి దిగివచ్చినాడు<br>
+                        నిత్యజీవ మార్గము చూపినాడు!
+                    </p>
+                </div>
+
+                <div class="chorus">
+                    <p>
+                        ఆయనే మార్గము... ఆయనే సత్యము...<br>
+                        ఆయనే జీవము... మన యేసయ్య!<br>
+                        ఆయనే ప్రేమ... ఆయనే శాంతి...<br>
+                        మన హృదయములో నివసించు రాజు!
+                    </p>
+                </div>
+
+                <div class="chorus">
+                    <p>
+                        హల్లెలూయా... హల్లెలూయా...<br>
+                        రాజాధిరాజు జన్మించెను!<br>
+                        హల్లెలూయా... హల్లెలూయా...<br>
+                        లోక రక్షకుడు పుట్టెను! (2)
+                    </p>
+                </div>
+
+                <div class="lyrics-part">
+                    <h3>ముగింపు</h3>
+                    <p>
+                        లోక రక్షకుడు పుట్టెను<br>
+                        ప్రేమ సందేశం తెచ్చెను<br>
+                        శాంతి మార్గము చూపెను<br>
+                        మన హృదయములో నిలిచెను!
+                        <br><br>
+                        యేసయ్యా... యేసయ్యా...<br>
+                        నీ నామమే మహిమ...<br>
+                        హల్లెలూయా... ఆమేన్!
+                    </p>
+                </div>
 
             </div>
-
         </section>
 
         <!-- Bible Verse -->
@@ -318,4 +479,5 @@
     </script>
 
 </body>
+
 </html>
